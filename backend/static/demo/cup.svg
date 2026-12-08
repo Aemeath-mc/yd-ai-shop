@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="白瓷咖啡杯">
+  <rect width="240" height="200" fill="#c9ded7"/><ellipse cx="118" cy="151" rx="72" ry="10" fill="#a5bcb4"/>
+  <path d="M150 77h14a21 21 0 0 1 0 42h-17" fill="none" stroke="#faf9f4" stroke-width="11"/>
+  <path d="M63 70h94l-6 48q-3 28-38 28h-8q-35 0-38-28z" fill="#faf9f4"/>
+  <ellipse cx="110" cy="71" rx="47" ry="10" fill="#eae8e1"/><ellipse cx="110" cy="71" rx="39" ry="6" fill="#84614e"/>
+</svg>

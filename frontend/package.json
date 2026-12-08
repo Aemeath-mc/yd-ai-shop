@@ -1,0 +1,9 @@
+{
+  "name": "yd-storefront-compat",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix ../frontend-web run dev",
+    "dev:alipay": "npm --prefix ../frontend-web run dev:alipay",
+    "build": "npm --prefix ../frontend-web run build"
+  }
+}

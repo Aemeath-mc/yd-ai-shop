@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="帆布手提袋">
+  <rect width="240" height="200" fill="#ebd9ce"/><ellipse cx="120" cy="163" rx="63" ry="8" fill="#d6bbae"/>
+  <path d="M97 88V63c0-33 46-33 46 0v25" fill="none" stroke="#896750" stroke-width="9"/>
+  <path d="M75 75h90l9 84q-54 9-108 0z" fill="#c99069"/><path d="m74 151 92 2M96 78v14m48-14v14" stroke="#a77758" stroke-width="2" fill="none"/>
+  <rect x="99" y="112" width="42" height="20" rx="2" fill="#e8d2b8"/>
+</svg>
